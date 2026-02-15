@@ -1,0 +1,35 @@
+=======================================================
+RESULTADOS DA SIMULAÇÃO DE VIDA ESTELAR
+Autor: Luiz Tiago Wilcke
+=======================================================
+
+1. PARÂMETROS INICIAIS
+-------------------------------------------------------
+Massa Inicial:      1.0000 M_sol
+Metalicidade (Z):   0.0200 (Z_sol ~ 0.02)
+Hidrogênio (X):     0.7000
+
+2. NOVO MODELO MATEMÁTICO (LEI DE WILCKE)
+-------------------------------------------------------
+Equação Base: t = t_sol * (M/M_sol)^(-alpha) * f(Z)
+Alpha Calibrado:    2.5 + 0.5*tanh(log10(M/M_sol))
+Tempo de Vida (SQ): 10 Bilhões de Anos
+
+3. CALIBRAÇÃO COM O SOL ATUAL (t = 4.6 Ganos)
+-------------------------------------------------------
+Luminosidade:       1.0937 L_sol (Ref: 1.00)
+Raio:               1.1787 R_sol (Ref: 1.00)
+Temp. Efetiva:      5436.96 K       (Ref: 5772 K)
+
+4. DADOS EVOLUTIVOS (Amostra)
+-------------------------------------------------------
+Tempo (Ga) | L (L_sol) | R (R_sol) | Teff (K)
+-----------|-----------|-----------|----------
+     0.20  |    0.7000 |    0.8900 |     5596
+     2.40  |    0.8591 |    1.0233 |     5494
+     4.80  |    1.1197 |    1.1940 |     5434
+     7.20  |    1.5100 |    1.3960 |     5415
+     9.40  |    2.0297 |    1.6135 |     5424
+
+=======================================================
+Fim do Relatório
